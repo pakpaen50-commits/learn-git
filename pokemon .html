@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Chakra Petch',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+background:#111827;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#ff4747;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+}
+
+img{
+width:100%;
+max-width:700px;
+display:block;
+margin:auto;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+}
+
+h1{
+text-align:center;
+margin:30px 0;
+font-size:45px;
+color:#ff4747;
+}
+
+p{
+font-size:20px;
+line-height:1.9;
+margin-top:20px;
+text-align:justify;
+}
+
+.back{
+display:inline-block;
+margin-top:40px;
+padding:12px 25px;
+background:#ff4747;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.back:hover{
+background:#ff2424;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+background:#111827;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">🏴‍☠️ Anime World</div>
+
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</nav>
+
+
+     <header class="slider">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <img id="slide" src="img/banner1.jpg" alt="Banner">
+
+    <div class="overlay">
+        <h1>ยินดีต้อนรับสู่ Anime World</h1>
+        <p>เว็บไซต์แนะนำอนิเมะยอดนิยมจากหลายแนว</p>
+    </div>
+
+    <button class="prev" onclick="changeSlide(-1)">❮</button>
+    <button class="next" onclick="changeSlide(1)">❯</button>
+
+</header>
+<div class="container">
+
+<img src="https://m.media-amazon.com/images/M/MV5BMzE0ZDU1MzQtNTNlYS00YjNlLWE2ODktZmFmNDYzMTBlZTBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+
+<h1>Pokémon</h1>
+
+<p>
+Pokémon เป็นอนิเมะแนวผจญภัยที่สร้างจากเกมชื่อดังของบริษัท Nintendo และ Game Freak เล่าเรื่องราวของ ซาโตชิ (Ash Ketchum) เด็กหนุ่มผู้ใฝ่ฝันที่จะเป็นโปเกมอนมาสเตอร์ เขาเริ่มต้นการเดินทางพร้อมกับโปเกมอนคู่ใจอย่าง พิคาชู ซึ่งในตอนแรกทั้งคู่ยังไม่ค่อยถูกกัน แต่เมื่อผ่านเหตุการณ์ต่าง ๆ ก็กลายเป็นเพื่อนที่เชื่อใจกันมากที่สุด
+</p>
+
+<p>
+ระหว่างการเดินทาง ซาโตชิได้ออกสำรวจภูมิภาคต่าง ๆ พบโปเกมอนหลากหลายสายพันธุ์ และเข้าร่วมการแข่งขันยิมเพื่อสะสมตราสัญลักษณ์สำหรับการเข้าแข่งขันลีกโปเกมอน นอกจากนี้ยังได้พบเพื่อนร่วมเดินทางหลายคน เช่น คาสึมิ (Misty) ทาเคชิ (Brock) และเพื่อนคนอื่น ๆ ที่ช่วยเหลือกันตลอดการผจญภัย
+</p>
+
+<p>
+อีกหนึ่งสีสันสำคัญของเรื่องคือ ทีมร็อกเก็ต ซึ่งประกอบด้วย มูซาชิ โคจิโร่ และเนียส พวกเขาพยายามจับพิคาชูอยู่เสมอ แต่แผนการก็มักจะล้มเหลวอย่างตลกขบขัน ทำให้ตัวละครกลุ่มนี้กลายเป็นที่จดจำของแฟน ๆ ทั่วโลก
+</p>
+
+<p>
+นอกจากการแข่งขันและการต่อสู้แล้ว Pokémon ยังสอดแทรกเรื่องมิตรภาพ ความรับผิดชอบ และการอยู่ร่วมกันระหว่างมนุษย์กับโปเกมอน ซาโตชิเรียนรู้ที่จะเคารพและดูแลโปเกมอนของตน รวมถึงพัฒนาทักษะการเป็นเทรนเนอร์ผ่านประสบการณ์ในแต่ละภูมิภาค
+</p>
+
+<p>
+ด้วยตัวละครที่น่ารัก โลกที่เต็มไปด้วยโปเกมอนนับร้อยสายพันธุ์ และการผจญภัยที่สนุกสนาน Pokémon จึงกลายเป็นหนึ่งในอนิเมะที่ได้รับความนิยมมากที่สุดในโลก และมีการสร้างภาคใหม่ เกม ภาพยนตร์ และสินค้าต่าง ๆ อย่างต่อเนื่องจนถึงปัจจุบัน
+</p>
+
+<a href="index.html" class="back">⬅ กลับหน้าแรก</a>
+
+</div>
+
+<footer>
+© 2026 Anime World จัดทำเพื่อการศึกษาขอบคุณครับ
+</footer>
+<script>
+
+const images = [
+    "https://i.redd.it/lucius-vs-one-piece-verse-v0-makfkjnau7pg1.jpg?width=1000&format=pjpg&auto=webp&s=28beaf772c381a1bc43ca6580fd4fd484769144f",
+    "https://images.lifestyleasia.com/wp-content/uploads/sites/8/2024/06/17180700/demon_slayer_all_arc_f.jpg?tr=w-1200,h-900",
+    "https://thisisgamethailand.com/wp-content/uploads/2025/02/image-1178.jpeg",
+    "https://m.media-amazon.com/images/M/MV5BZTI4ZGMxN2UtODlkYS00MTBjLWE1YzctYzc3NDViMGI0ZmJmXkEyXkFqcGc@._V1_.jpg",
+    "https://upload.wikimedia.org/wikipedia/en/thumb/0/00/Digimon15key.jpg/250px-Digimon15key.jpg",
+    "https://m.media-amazon.com/images/M/MV5BMzE0ZDU1MzQtNTNlYS00YjNlLWE2ODktZmFmNDYzMTBlZTBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "https://m.media-amazon.com/images/M/MV5BNmFiM2FkYTYtY2FiOS00ZWJkLTkyOTgtNmFmODI4NjcwNDgzXkEyXkFqcGc@._V1_.jpg",
+    
+];
+
+let current=0;
+
+const slide=document.getElementById("slide");
+
+slide.src=images[current];
+
+function changeSlide(step){
+
+current+=step;
+
+if(current>=images.length){
+current=0;
+}
+
+if(current<0){
+current=images.length-1;
+}
+
+slide.src=images[current];
+
+}
+
+setInterval(function(){
+
+changeSlide(1);
+
+},3000);
+
+</script>
+</body>
+</html>

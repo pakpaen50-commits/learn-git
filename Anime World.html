@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime World</title>
+    <link rel="stylesheet" href="./Anime World_files/style.css">
+</head>
+
+<body>
+
+    <!-- เมนู -->
+    <nav>
+        <h2>Anime World</h2>
+
+        <ul>
+            <li><a href="http://127.0.0.1:5500/index2.html">Home</a></li>
+            <li><a href="http://127.0.0.1:5500/about2.html">About</a></li>
+            <li><a href="http://127.0.0.1:5500/contact2.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- รูปภาพ -->
+    <header>
+        <img src="./Anime World_files/featured-new.jpg" alt="Anime Banner">
+    </header>
+
+    <!-- เนื้อหา -->
+    <section>
+        <h1>ยินดีต้อนรับสู่ Anime World</h1>
+
+        <p>
+            เว็บไซต์สำหรับแนะนำอนิเมะยอดนิยม
+            ทั้งแนวแอ็กชัน แฟนตาซี โรแมนติก คอมเมดี้
+            และอนิเมะใหม่ที่น่าสนใจ
+        </p>
+
+        <h2>อนิเมะแนะนำ</h2>
+
+        <div class="card">
+            <img src="./Anime World_files/lucius-vs-one-piece-verse-v0-makfkjnau7pg1.jpg" alt="One Piece">
+            <h3>One Piece</h3>
+            <p>ผจญภัยตามล่าขุมทรัพย์แห่งราชาโจรสลัด</p>
+        </div>
+
+        <div class="card">
+            <img src="./Anime World_files/demon_slayer_all_arc_f.jpg" alt="Demon Slayer">
+            <h3>Demon Slayer</h3>
+            <p>เรื่องราวของนักล่าอสูรและการปกป้องครอบครัว</p>
+        </div>
+
+        <div class="card">
+            <img src="./Anime World_files/image-1178.jpeg" alt="Naruto">
+            <h3>Naruto</h3>
+            <p>การเดินทางของนินจาผู้มีความฝันเป็นโฮคาเงะ</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Anime World | จัดทำเพื่อการศึกษา</p>
+    </footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
